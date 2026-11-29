@@ -71,6 +71,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(DWStoneBlocks.POLISHED_SLATE);
         blockWithItem(DWStoneBlocks.SMOOTH_SLATE);
         blockWithItem(DWStoneBlocks.COBBLED_SLATE);
+        blockWithItem(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK);
         blockWithItem(DWStoneBlocks.CHISELED_DEEPSTONE);
         blockWithItem(DWStoneBlocks.CHISELED_SLATE);
         fenceBlock(((FenceBlock) DWWoodBlocks.RED_CORALWOOD_FENCE.get()), blockTexture(DWWoodBlocks.RED_CORALWOOD_PLANKS.get()));

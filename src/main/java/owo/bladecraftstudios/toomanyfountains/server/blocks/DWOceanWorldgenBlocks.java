@@ -40,6 +40,16 @@ public class DWOceanWorldgenBlocks {
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
     public static final RegistryObject<Block> HOT_ROCK = DWBlocks.registerBlock("hot_rock",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
+    public static final RegistryObject<Block> HOT_ROCK_STAIRS = DWBlocks.registerBlock("hot_rock_stairs",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
+    public static final RegistryObject<Block> HOT_ROCK_SLAB = DWBlocks.registerBlock("hot_rock_slab",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
+    public static final RegistryObject<Block> COBBLED_HOT_ROCK = DWBlocks.registerBlock("cobbled_hot_rock",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
+    public static final RegistryObject<Block> COBBLED_HOT_ROCK_STAIRS = DWBlocks.registerBlock("cobbled_hot_rock_stairs",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
+    public static final RegistryObject<Block> COBBLED_HOT_ROCK_SLAB = DWBlocks.registerBlock("cobbled_hot_rock_slab",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.STONE).sound(SoundType.DEEPSLATE)));
     public static final RegistryObject<Block> SHALLOWLIGHT_GRASS = DWBlocks.registerBlock("shallowlight_grass",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.GRASS).sound(SoundType.GRASS)));
     public static final RegistryObject<Block> DEEPLIGHT_GRASS = DWBlocks.registerBlock("deeplight_grass",

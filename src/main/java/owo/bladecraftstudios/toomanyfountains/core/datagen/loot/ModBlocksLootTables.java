@@ -62,7 +62,15 @@ public class ModBlocksLootTables extends BlockLootSubProvider {
         this.dropSelf(DWWoodBlocks.DEAD_CORALWOOD_LOG.get());
         this.dropSelf(DWWoodBlocks.DEAD_CORALWOOD_WOOD.get());
         this.dropSelf(DWOceanWorldgenBlocks.HOT_PATH.get());
-        this.dropSelf(DWOceanWorldgenBlocks.HOT_ROCK.get());
+        this.dropOther(DWOceanWorldgenBlocks.HOT_ROCK.get(), DWOceanWorldgenBlocks.COBBLED_HOT_ROCK.get());
+        this.dropSelf(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK.get());
+        this.dropWhenSilkTouch(DWOceanWorldgenBlocks.HOT_ROCK.get());
+        this.dropOther(DWOceanWorldgenBlocks.HOT_ROCK_STAIRS.get(), DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_STAIRS.get());
+        this.dropSelf(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_STAIRS.get());
+        this.dropWhenSilkTouch(DWOceanWorldgenBlocks.HOT_ROCK_STAIRS.get());
+        this.dropOther(DWOceanWorldgenBlocks.HOT_ROCK_SLAB.get(), DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_SLAB.get());
+        this.dropSelf(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_SLAB.get());
+        this.dropWhenSilkTouch(DWOceanWorldgenBlocks.HOT_ROCK_SLAB.get());
         this.dropSelf(DWOceanWorldgenBlocks.OCEAN_DIRT.get());
         this.dropOther(DWOceanWorldgenBlocks.OCEAN_SLATE.get(), DWStoneBlocks.COBBLED_SLATE.get());
         this.dropSelf(DWStoneBlocks.SLATE_BRICKS.get());

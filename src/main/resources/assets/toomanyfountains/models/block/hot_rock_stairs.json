@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "toomanyfountains:block/hot_pathpath_side",
+    "side": "toomanyfountains:block/hot_pathpath_side",
+    "top": "toomanyfountains:block/hot_pathpath_side"
+  }
+}
