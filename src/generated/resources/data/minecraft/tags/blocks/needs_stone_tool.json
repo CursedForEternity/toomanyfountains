@@ -1,6 +1,17 @@
 {
   "values": [
-    "toomanyfountains:foam_ore",
-    "toomanyfountains:ocean_slate"
+    "toomanyfountains:hot_path",
+    "toomanyfountains:hot_rock",
+    "toomanyfountains:hot_rock_stairs",
+    "toomanyfountains:hot_rock_slab",
+    "toomanyfountains:cobbled_hot_rock",
+    "toomanyfountains:cobbled_hot_rock_stairs",
+    "toomanyfountains:cobbled_hot_rock_slab",
+    "toomanyfountains:deepstone",
+    "toomanyfountains:deepstone_bricks",
+    "toomanyfountains:polished_deepstone",
+    "toomanyfountains:smooth_deepstone",
+    "toomanyfountains:cobbled_deepstone",
+    "toomanyfountains:chiseled_deepstone"
   ]
 }

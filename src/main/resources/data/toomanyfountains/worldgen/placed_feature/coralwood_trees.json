@@ -1,0 +1,33 @@
+{
+	"feature": "toomanyfountains:coralwood_trees",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": {
+				"type": "minecraft:weighted_list",
+				"distribution": [
+					{
+						"weight": 8,
+						"data": 2
+					},
+					{
+						"weight": 2,
+						"data": 3
+					}
+				]
+			}
+		},
+		{ "type": "minecraft:in_square" },
+		{ "type": "minecraft:surface_water_depth_filter", "max_water_depth": 30 },
+		{ "type": "minecraft:heightmap", "heightmap": "OCEAN_FLOOR_WG" },
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:matching_blocks",
+				"offset": [ 0, -1, 0 ],
+				"blocks": [ "toomanyfountains:shallowlight_grass_block" ]
+			}
+		},
+		{ "type": "minecraft:biome" }
+	]
+}

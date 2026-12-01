@@ -58,6 +58,8 @@ public class DWOceanWorldgenBlocks {
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.GRASS).sound(SoundType.GRASS)));
     public static final RegistryObject<Block> SUNKENLIGHT_GRASS = DWBlocks.registerBlock("sunkenlight_grass",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.GRASS).sound(SoundType.GRASS)));
+    public static final RegistryObject<Block> BUBBLY_LEAVES = DWBlocks.registerBlock("bubbly_leaves",
+            () -> new BubblyLeavesBlock(BlockBehaviour.Properties.copy(Blocks.AZALEA_LEAVES).sound(SoundType.AZALEA_LEAVES)));
 
     // This exists to ensure the class is loaded and statics... staticed
     public static void register() {}

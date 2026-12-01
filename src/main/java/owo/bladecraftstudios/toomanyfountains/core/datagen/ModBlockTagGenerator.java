@@ -24,10 +24,26 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
      */
     @Override
     protected void addTags(HolderLookup.@NotNull Provider provider) {
-        this.tag(BlockTags.NEEDS_STONE_TOOL);
+        this.tag(BlockTags.NEEDS_STONE_TOOL)
+                .add(DWOceanWorldgenBlocks.HOT_PATH.get())
+                .add(DWOceanWorldgenBlocks.HOT_ROCK.get())
+                .add(DWOceanWorldgenBlocks.HOT_ROCK_STAIRS.get())
+                .add(DWOceanWorldgenBlocks.HOT_ROCK_SLAB.get())
+                .add(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK.get())
+                .add(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_STAIRS.get())
+                .add(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_SLAB.get())
+                .add(DWOceanWorldgenBlocks.DEEPSTONE.get())
+                .add(DWStoneBlocks.DEEPSTONE_BRICKS.get())
+                .add(DWStoneBlocks.POLISHED_DEEPSTONE.get())
+                .add(DWStoneBlocks.SMOOTH_DEEPSTONE.get())
+                .add(DWStoneBlocks.COBBLED_DEEPSTONE.get())
+                .add(DWStoneBlocks.CHISELED_DEEPSTONE.get())
+        ;
         this.tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(DWCircusBlocks.MEMOSHARD_ORE.get())
                 .add(DWCircusBlocks.MEMOROCK.get())
+                .add(DWOceanWorldgenBlocks.ABYSS_ORE.get())
+                .add(DWOceanWorldgenBlocks.HYDRON_ORE.get());
         ;
         this.tag(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(DWOceanWorldgenBlocks.SHALLOWLIGHT_GRASS_BLOCK.get())

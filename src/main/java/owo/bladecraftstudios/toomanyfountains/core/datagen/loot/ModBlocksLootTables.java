@@ -71,6 +71,7 @@ public class ModBlocksLootTables extends BlockLootSubProvider {
         this.dropOther(DWOceanWorldgenBlocks.HOT_ROCK_SLAB.get(), DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_SLAB.get());
         this.dropSelf(DWOceanWorldgenBlocks.COBBLED_HOT_ROCK_SLAB.get());
         this.dropWhenSilkTouch(DWOceanWorldgenBlocks.HOT_ROCK_SLAB.get());
+        this.dropWhenSilkTouch(DWOceanWorldgenBlocks.BUBBLY_LEAVES.get());
         this.dropSelf(DWOceanWorldgenBlocks.OCEAN_DIRT.get());
         this.dropOther(DWOceanWorldgenBlocks.OCEAN_SLATE.get(), DWStoneBlocks.COBBLED_SLATE.get());
         this.dropSelf(DWStoneBlocks.SLATE_BRICKS.get());

@@ -57,6 +57,7 @@ public class CreativeTabs {
         output.accept(DWOceanWorldgenBlocks.FOAM_ORE.get());
         output.accept(DWOceanWorldgenBlocks.ABYSS_ORE.get());
         output.accept(DWOceanWorldgenBlocks.HYDRON_ORE.get());
+        output.accept(DWOceanWorldgenBlocks.BUBBLY_LEAVES.get());
         output.accept(DWOceanWorldgenBlocks.BUBBLE_SAND.get());
         output.accept(DWOceanWorldgenBlocks.BUBBLE_SANDSTONE.get());
         output.accept(DWOceanWorldgenBlocks.OCEAN_SLATE.get());

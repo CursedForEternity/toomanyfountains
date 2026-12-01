@@ -1,6 +1,8 @@
 {
   "values": [
     "toomanyfountains:memoshard_ore",
-    "toomanyfountains:memorock"
+    "toomanyfountains:memorock",
+    "toomanyfountains:abyss_ore",
+    "toomanyfountains:hydron_ore"
   ]
 }

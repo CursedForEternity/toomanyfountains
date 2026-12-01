@@ -1,7 +1,65 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
   "textures": {
-    "end": "toomanyfountains:block/purple_coralwood_log_top",
-    "side": "toomanyfountains:block/purple_coralwood_log"
-  }
+    "0": "toomanyfountains:block/purple_coralwood_log_top",
+    "2": "toomanyfountains:block/purple_coralwood_log_top",
+    "3": "toomanyfountains:block/purple_coralwood_log",
+    "4": "toomanyfountains:block/purple_coralwood_log",
+    "5": "toomanyfountains:block/purple_coral_outline",
+    "particle": "toomanyfountains:block/purple_coralwood_log_top"
+  },
+  "elements": [
+    {
+      "name": "inner",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "north"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "east"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "south"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#0", "cullface": "west"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "up"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#2", "cullface": "down"}
+      }
+    },
+    {
+      "name": "outer",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "shade": false,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#3", "cullface": "north"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#3", "cullface": "east"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#3", "cullface": "south"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#3", "cullface": "west"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#4", "cullface": "up"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#4", "cullface": "down"}
+      }
+    },
+    {
+      "name": "outline",
+      "from": [17, 17, 17],
+      "to": [-1, -1, -1],
+      "forge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "shade": false,
+      "rotation": {"angle": 0, "axis": "y", "origin": [18, 18, 18]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "south"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "west"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "north"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "east"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "down"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#5", "cullface": "up"}
+      }
+    }
+  ]
 }
