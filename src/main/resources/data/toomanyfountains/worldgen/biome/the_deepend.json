@@ -29,7 +29,7 @@
     ["toomanyfountains:foam_ore_slate", "toomanyfountains:foam_ore_dirt_blob", "toomanyfountains:foam_ore_in_dirt"],
     [],
     [],
-    ["toomanyfountains:deeplight_grass"],
+    ["toomanyfountains:deeplight_grass","toomanyfountains:deepend_pillars"],
     []
   ]
 }

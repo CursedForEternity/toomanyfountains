@@ -1,6 +1,7 @@
 package owo.bladecraftstudios.toomanyfountains;
 
 import com.mojang.logging.LogUtils;
+import destiny.penumbra_phantasm.server.registry.ParticleTypeRegistry;
 import net.minecraft.client.renderer.Sheets;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
@@ -19,9 +20,8 @@ import owo.bladecraftstudios.toomanyfountains.core.networking.Networking;
 //import owo.bladecraftstudios.toomanyfountains.core.util.ModWoodTypes;
 import owo.bladecraftstudios.toomanyfountains.core.util.UniversalCommon;
 import owo.bladecraftstudios.toomanyfountains.server.blocks.DWBlocks;
-import owo.bladecraftstudios.toomanyfountains.server.registries.DWFluidTypes;
-import owo.bladecraftstudios.toomanyfountains.server.registries.DWFluids;
-import owo.bladecraftstudios.toomanyfountains.server.registries.DWItems;
+import owo.bladecraftstudios.toomanyfountains.server.registries.*;
+
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(TooManyFountains.MODID)
@@ -56,6 +56,9 @@ public class TooManyFountains {
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
 
         Networking.registerPackets();
+
+        DWParticles.register(modEventBus);
+        DWFeatures.register(modEventBus);
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {

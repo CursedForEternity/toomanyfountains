@@ -9,9 +9,21 @@
       {
         "biome": "toomanyfountains:the_shallows",
         "parameters": {
-          "temperature": [-1.0, 1.0],
+          "temperature": [-1.0, 0.0],
           "humidity": [-1.0, 1.0],
-          "continentalness": [0.5, 1.0],
+          "continentalness": [-0.2, 1.0],
+          "erosion": [-1.0, 1.0],
+          "weirdness": [-1.0, 1.0],
+          "depth": 0.0,
+          "offset": 0.0
+        }
+      },
+      {
+        "biome": "toomanyfountains:coralwood_forest",
+        "parameters": {
+          "temperature": [0.0, 1.0],
+          "humidity": [-1.0, 1.0],
+          "continentalness": [-0.2, 1.0],
           "erosion": [-1.0, 1.0],
           "weirdness": [-1.0, 1.0],
           "depth": 0.0,
@@ -21,9 +33,21 @@
       {
         "biome": "toomanyfountains:the_deepend",
         "parameters": {
-          "temperature": [-1.0, 1.0],
+          "temperature": [-1.0, 0.0],
           "humidity": [-1.0, 1.0],
-          "continentalness": [0.1, 0.5],
+          "continentalness": [-0.55, -0.2],
+          "erosion": [-1.0, 1.0],
+          "weirdness": [-1.0, 1.0],
+          "depth": 0.0,
+          "offset": 0.0
+        }
+      },
+      {
+        "biome": "toomanyfountains:titanic_badlands",
+        "parameters": {
+          "temperature": [0.0, 1.0],
+          "humidity": [-1.0, 1.0],
+          "continentalness": [-0.55, -0.2],
           "erosion": [-1.0, 1.0],
           "weirdness": [-1.0, 1.0],
           "depth": 0.0,
@@ -33,9 +57,21 @@
       {
         "biome": "toomanyfountains:abyssal_depths",
         "parameters": {
-          "temperature": [-1.0, 1.0],
+          "temperature": [-1.0, 0.0],
           "humidity": [-1.0, 1.0],
-          "continentalness": [-0.3, 0.1],
+          "continentalness": [-0.8, -0.55],
+          "erosion": [-1.0, 1.0],
+          "weirdness": [-1.0, 1.0],
+          "depth": 0.0,
+          "offset": 0.0
+        }
+      },
+      {
+        "biome": "toomanyfountains:kelpen_forest",
+        "parameters": {
+          "temperature": [0.0, 1.0],
+          "humidity": [-1.0, 1.0],
+          "continentalness": [-0.8, -0.55],
           "erosion": [-1.0, 1.0],
           "weirdness": [-1.0, 1.0],
           "depth": 0.0,
@@ -47,7 +83,7 @@
         "parameters": {
           "temperature": [-1.0, 1.0],
           "humidity": [-1.0, 1.0],
-          "continentalness": [-1.0, -0.3],
+          "continentalness": [-1.0, -0.8],
           "erosion": [-1.0, 1.0],
           "weirdness": [-1.0, 1.0],
           "depth": 0.0,

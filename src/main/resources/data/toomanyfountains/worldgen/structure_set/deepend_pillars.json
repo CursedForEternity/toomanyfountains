@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "toomanyfountains:deepend_pillars",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 84729104,
+    "spacing": 2,
+    "separation": 1
+  }
+}

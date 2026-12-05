@@ -22,7 +22,7 @@
 						"predicates": [
 							{
 								"type": "minecraft:matching_blocks",
-								"blocks": [ "penumbra_phantasm:luminescent_water" ]
+								"blocks": [ "minecraft:air" ]
 							},
 							{
 								"type": "minecraft:matching_blocks",

@@ -6,7 +6,7 @@
 		"targets": [
 			{
 				"target": { "predicate_type": "minecraft:tag_match", "tag": "toomanyfountains:ocean_slate_ore_replaceables" },
-				"state": { "Name": "toomanyfountains:ocean_slate_foam_ore" }
+				"state": { "Name": "toomanyfountains:foam_ore" }
 			}
 		]
 	}

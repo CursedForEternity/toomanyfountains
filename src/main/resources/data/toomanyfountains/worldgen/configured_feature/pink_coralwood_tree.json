@@ -36,11 +36,11 @@
 			"bend_length": { "type": "minecraft:uniform", "value": { "min_inclusive": 1, "max_inclusive": 3 } }
 		},
 		"foliage_placer": {
-			"type": "minecraft:acacia_foliage_placer",
+			"type": "minecraft:random_spread_foliage_placer",
 			"radius": 3,
-			"offset": 0,
+			"offset": 1,
 			"foliage_height": 3,
-			"leaf_placement_attempts": 50
+			"leaf_placement_attempts": 70
 		},
 		"decorators": []
 	}

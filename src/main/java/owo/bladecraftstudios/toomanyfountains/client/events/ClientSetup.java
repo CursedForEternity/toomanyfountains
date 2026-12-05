@@ -28,4 +28,5 @@ public class ClientSetup {
         event.register(CAST_SPELL);
         event.register(SWITCH_SPELL);
     }
+
 }

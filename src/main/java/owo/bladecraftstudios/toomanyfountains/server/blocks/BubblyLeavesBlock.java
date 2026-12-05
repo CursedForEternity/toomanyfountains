@@ -2,12 +2,12 @@ package owo.bladecraftstudios.toomanyfountains.server.blocks;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import owo.bladecraftstudios.toomanyfountains.server.registries.DWParticles;
 
 public class BubblyLeavesBlock extends LeavesBlock {
     public BubblyLeavesBlock(Properties properties) {
@@ -23,12 +23,12 @@ public class BubblyLeavesBlock extends LeavesBlock {
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource randomSource) {
         super.animateTick(state, level, pos, randomSource);
-        if (randomSource.nextInt(15) == 0) {
+        if (randomSource.nextInt(20) == 0) {
             BlockPos posBelow = pos.below();
             BlockState stateBelow = level.getBlockState(posBelow);
 
             if (!isFaceFull(stateBelow.getCollisionShape(level, posBelow), Direction.UP)) {
-                ParticleUtils.spawnParticleBelow(level, pos, randomSource, ParticleTypes.FALLING_WATER);
+                ParticleUtils.spawnParticleBelow(level, pos, randomSource, DWParticles.BUBBLY_BUBBLE.get());
             }
         }
     }
