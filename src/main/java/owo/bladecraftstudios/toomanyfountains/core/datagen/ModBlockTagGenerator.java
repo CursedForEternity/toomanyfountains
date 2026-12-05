@@ -42,6 +42,9 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
         this.tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(DWCircusBlocks.MEMOSHARD_ORE.get())
                 .add(DWCircusBlocks.MEMOROCK.get())
+                .add(DWOceanWorldgenBlocks.OCEANGOLD_BLOCK.get())
+                .add(DWOceanWorldgenBlocks.OCEANGOLD_BRICKS.get())
+                .add(DWOceanWorldgenBlocks.OCEANGOLD_PILLAR.get())
                 .add(DWOceanWorldgenBlocks.ABYSS_ORE.get())
                 .add(DWOceanWorldgenBlocks.HYDRON_ORE.get());
         ;

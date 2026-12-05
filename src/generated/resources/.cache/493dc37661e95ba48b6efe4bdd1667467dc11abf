@@ -1,9 +1,9 @@
-// 1.20.1	2026-11-29T19:56:01.6769716	Tags for minecraft:block mod id toomanyfountains
+// 1.20.1	2026-12-05T18:00:27.5699839	Tags for minecraft:block mod id toomanyfountains
 8ea1a59cc7bf0e5acdb24c0614fea475967853eb data/minecraft/tags/blocks/fences.json
 2b9966ca24e47892cddb5ef86c7f53dd0e855fbf data/minecraft/tags/blocks/fence_gates.json
 7d2153352f967edf8414f3d0d7a67d888a14b296 data/minecraft/tags/blocks/mineable/axe.json
 964e7728f3cbbabb9f0fb93e66082e1b65184326 data/minecraft/tags/blocks/mineable/pickaxe.json
 2f80d30dc5cfae9684c191b33df671a097026cdf data/minecraft/tags/blocks/mineable/shovel.json
-96422c2ef74ebfe3aa85720796ea0965bf77da27 data/minecraft/tags/blocks/needs_iron_tool.json
+4bb6cdb78c8d3714a85993de649455dc5294b553 data/minecraft/tags/blocks/needs_iron_tool.json
 463b9b13831b8d7dfce14b77fcb341f704b13dbd data/minecraft/tags/blocks/needs_stone_tool.json
 8b6697322b13ae6e2a4da108d2fa7ffd2acef443 data/minecraft/tags/blocks/walls.json

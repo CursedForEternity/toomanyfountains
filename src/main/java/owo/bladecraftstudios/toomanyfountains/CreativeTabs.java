@@ -134,6 +134,9 @@ public class CreativeTabs {
         output.accept(DWWoodBlocks.PURPLE_CORALWOOD_BUTTON.get());
         output.accept(DWWoodBlocks.PURPLE_CORALWOOD_DOOR.get());
         output.accept(DWWoodBlocks.PURPLE_CORALWOOD_TRAPDOOR.get());
+        output.accept(DWOceanWorldgenBlocks.OCEANGOLD_BLOCK.get());
+        output.accept(DWOceanWorldgenBlocks.OCEANGOLD_BRICKS.get());
+        output.accept(DWOceanWorldgenBlocks.OCEANGOLD_PILLAR.get());
     }).build());
 
     public static final RegistryObject<CreativeModeTab> DESOLATE_TAB = CREATIVE_TABS.register("ocean_second_dw", () -> CreativeModeTab.builder().icon(() -> new ItemStack(DWWoodBlocks.DEAD_CORALWOOD_LOG.get())).title(Component.translatable("creativetab.ocean_second_dw")).displayItems((itemDisplayParameters, output) -> {

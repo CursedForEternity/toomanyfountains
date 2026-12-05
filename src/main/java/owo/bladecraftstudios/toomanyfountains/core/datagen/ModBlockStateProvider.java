@@ -63,6 +63,9 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(DWOceanWorldgenBlocks.DEEPSTONE);
         blockWithItem(DWOceanWorldgenBlocks.OCEAN_DIRT);
         blockWithItem(DWOceanWorldgenBlocks.BUBBLY_LEAVES);
+        blockWithItem(DWOceanWorldgenBlocks.OCEANGOLD_BLOCK);
+        blockWithItem(DWOceanWorldgenBlocks.OCEANGOLD_BRICKS);
+        blockWithItem(DWOceanWorldgenBlocks.OCEANGOLD_PILLAR);
         blockColumn(DWOceanWorldgenBlocks.OCEAN_SLATE);
         blockWithItem(DWOceanWorldgenBlocks.FOAM_ORE);
         blockWithItem(DWOceanWorldgenBlocks.OCEAN_DIRT_FOAM_ORE);

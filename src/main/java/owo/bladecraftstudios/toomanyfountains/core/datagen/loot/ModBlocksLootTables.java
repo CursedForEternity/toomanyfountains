@@ -156,6 +156,9 @@ public class ModBlocksLootTables extends BlockLootSubProvider {
         this.dropSelf(DWWoodBlocks.PINK_CORALWOOD_TRAPDOOR.get());
         this.dropSelf(DWOceanWorldgenBlocks.BUBBLE_SAND.get());
         this.dropSelf(DWOceanWorldgenBlocks.BUBBLE_SANDSTONE.get());
+        this.dropSelf(DWOceanWorldgenBlocks.OCEANGOLD_BLOCK.get());
+        this.dropSelf(DWOceanWorldgenBlocks.OCEANGOLD_BRICKS.get());
+        this.dropSelf(DWOceanWorldgenBlocks.OCEANGOLD_PILLAR.get());
 
         //Cold Place
         this.dropSelf(DWWoodBlocks.SOOT_SNOW.get());

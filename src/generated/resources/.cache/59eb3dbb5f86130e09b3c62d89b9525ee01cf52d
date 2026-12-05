@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-29T19:56:01.6779726	Loot Tables
+// 1.20.1	2026-12-05T18:00:27.5709846	Loot Tables
 91c39e9e330daeeee07897011d2a05f4f8fc3393 data/toomanyfountains/loot_tables/blocks/abysslight_grass.json
 43b09c93f2c1df774960975f8ce8b87c30700ae7 data/toomanyfountains/loot_tables/blocks/abysslight_grass_block.json
 fd853f8e65693bc7d44df9337e9ba21a9e0521af data/toomanyfountains/loot_tables/blocks/abyss_ore.json
@@ -161,6 +161,9 @@ d075042ca5c1dd9c493cc42cae4d63e3684eb968 data/toomanyfountains/loot_tables/block
 0775ad4d33921536c095e12c98e28463ce44b998 data/toomanyfountains/loot_tables/blocks/memoshard_block.json
 4756f3f99c3b6d7ccf53004515ea06f32728bb79 data/toomanyfountains/loot_tables/blocks/memoshard_ore.json
 8c10b56c2a4b3d30eeaa9689fd3fc902a53481d4 data/toomanyfountains/loot_tables/blocks/mossy_rooted_bark_bricks.json
+44094cbc900a5e4e5e4e6998741037fbf6f3887f data/toomanyfountains/loot_tables/blocks/oceangold_block.json
+7130aeb6c3adfefdc9749859e0620d0471dc39e7 data/toomanyfountains/loot_tables/blocks/oceangold_bricks.json
+e89320d7c93287d0c97cf0dc1f98cdef63fe4735 data/toomanyfountains/loot_tables/blocks/oceangold_pillar.json
 00c1b7b82f6d16b92bf6010d754048423e099b1f data/toomanyfountains/loot_tables/blocks/ocean_dirt.json
 fad04b6b9954dc7ac69d6dc274c912317ecf2588 data/toomanyfountains/loot_tables/blocks/ocean_dirt_foam_ore.json
 9c3c1a3e90acb6a6f9eb86eb265ee21bee2198cd data/toomanyfountains/loot_tables/blocks/ocean_slate.json

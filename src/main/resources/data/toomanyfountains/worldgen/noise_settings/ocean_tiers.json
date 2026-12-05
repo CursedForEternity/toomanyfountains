@@ -42,15 +42,7 @@
       "shift_y": 0,
       "shift_z": "minecraft:shift_z"
     },
-    "continents": {
-      "type": "minecraft:shifted_noise",
-      "noise": "minecraft:continentalness",
-      "xz_scale": 0.07,
-      "y_scale": 0.0,
-      "shift_x": "minecraft:shift_x",
-      "shift_y": 0.0,
-      "shift_z": "minecraft:shift_z"
-    },
+    "continents": "minecraft:overworld/continents",
     "erosion": "minecraft:overworld/erosion",
     "depth": "minecraft:overworld/depth",
     "ridges": "minecraft:overworld/ridges",
@@ -66,15 +58,7 @@
       "argument2": {
         "type": "minecraft:spline",
         "spline": {
-          "coordinate": {
-            "type": "minecraft:shifted_noise",
-            "noise": "minecraft:continentalness",
-            "xz_scale": 0.07,
-            "y_scale": 0.0,
-            "shift_x": "minecraft:shift_x",
-            "shift_y": 0.0,
-            "shift_z": "minecraft:shift_z"
-          },
+          "coordinate": "minecraft:overworld/continents",
           "points": [
             { "location": -1.0,  "value": -1.05, "derivative": 0.0 },
             { "location": -0.88, "value": -1.05, "derivative": 0.5 },
@@ -109,24 +93,16 @@
               "argument2": {
                 "type": "minecraft:spline",
                 "spline": {
-                  "coordinate": {
-                    "type": "minecraft:shifted_noise",
-                    "noise": "minecraft:continentalness",
-                    "xz_scale": 0.07,
-                    "y_scale": 0.0,
-                    "shift_x": "minecraft:shift_x",
-                    "shift_y": 0.0,
-                    "shift_z": "minecraft:shift_z"
-                  },
+                  "coordinate": "minecraft:overworld/continents",
                   "points": [
-                    { "location": -1.0, "value": -0.55, "derivative": 0.0 },
-                    { "location": -0.35, "value": -0.55, "derivative": 0.0 },
-                    { "location": -0.25, "value": -0.03, "derivative": 0.0 },
-                    { "location": 0.05, "value": -0.03, "derivative": 0.0 },
-                    { "location": 0.15, "value": 0.75, "derivative": 0.0 },
-                    { "location": 0.45, "value": 0.75, "derivative": 0.0 },
-                    { "location": 0.55, "value": 1.38, "derivative": 0.0 },
-                    { "location": 1.0, "value": 1.38, "derivative": 0.0 }
+                    { "location": -1.0,  "value": -1.05, "derivative": 0.0 },
+                    { "location": -0.88, "value": -1.05, "derivative": 0.5 },
+                    { "location": -0.72, "value": -0.45, "derivative": 0.5 },
+                    { "location": -0.62, "value": -0.45, "derivative": 0.5 },
+                    { "location": -0.46, "value":  0.35, "derivative": 0.5 },
+                    { "location": -0.32, "value":  0.35, "derivative": 0.8 },
+                    { "location": -0.10, "value":  1.38, "derivative": 0.5 },
+                    { "location":  1.0,  "value":  1.38, "derivative": 0.0 }
                   ]
                 }
               }
@@ -164,7 +140,6 @@
             "toomanyfountains:the_shallows",
             "toomanyfountains:coralwood_forest"
           ]
-
         },
         "then_run": {
           "type": "minecraft:sequence",
@@ -208,7 +183,6 @@
             "toomanyfountains:the_deepend",
             "toomanyfountains:titanic_badlands"
           ]
-
         },
         "then_run": {
           "type": "minecraft:sequence",
@@ -252,7 +226,6 @@
             "toomanyfountains:abyssal_depths",
             "toomanyfountains:kelpen_forest"
           ]
-
         },
         "then_run": {
           "type": "minecraft:condition",

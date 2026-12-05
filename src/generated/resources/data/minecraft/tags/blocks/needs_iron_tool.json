@@ -2,6 +2,9 @@
   "values": [
     "toomanyfountains:memoshard_ore",
     "toomanyfountains:memorock",
+    "toomanyfountains:oceangold_block",
+    "toomanyfountains:oceangold_bricks",
+    "toomanyfountains:oceangold_pillar",
     "toomanyfountains:abyss_ore",
     "toomanyfountains:hydron_ore"
   ]
